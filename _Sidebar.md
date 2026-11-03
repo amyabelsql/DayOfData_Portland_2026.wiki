@@ -1,13 +1,8 @@
-**[[Home]]**
+**DemoShop wiki**
 
-**Team**
-- [[On-Call Guide|On-Call-Guide]]
-- [[Naming Conventions|Naming-Conventions]]
-
-**SOPs**
-- [[Schema Change|SOP-Schema-Change]]
-- [[Change Window Checklist|SOP-Change-Window-Checklist]]
-
-**Runbooks**
-- [[Test Schema Failed|Runbook-Test-Schema-Failed]]
-- [[Board Automation Failed|Runbook-Board-Automation-Failed]]
+- [[Home]]
+- [[How We Decide What To Automate|How-We-Decide-What-To-Automate]]
+- [[DemoShop Data Model|DemoShop-Data-Model]]
+- [[Pull Request Flow|Pull-Request-Flow]]
+- [[Branching]]
+- [[Deployment Runbook|Deployment-Runbook]]

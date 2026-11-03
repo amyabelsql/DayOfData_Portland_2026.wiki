@@ -1,36 +1,22 @@
-# DayOfData Portland 2026 Wiki
+# DemoShop team wiki
 
-This wiki is an **example** of what a database team keeps in a GitHub wiki.
-The repo holds the code and the demo steps. The wiki holds the knowledge people need **while doing the work**:
-who to call, how we name things, and the step-by-step procedures we follow.
+This wiki lives as Markdown in the repo, in `03_DocsWikiMermaid/wiki/`. Every page gets reviewed in a pull request, just like code.
 
-> Sample content for a demo. The people, phone numbers, and channels are made up.
+To change a page, edit the file in the repo and run `pwsh ./03_DocsWikiMermaid/run.ps1`. Edits made here in the wiki get replaced the next time it runs.
 
-## Why a wiki and not a README?
+## The steps
 
-| Put it in the **repo** (README, docs) | Put it in the **wiki** |
-|---|---|
-| Changes with the code and needs review | Changes often, edited by anyone on the team |
-| Setup steps for this code | On-call guides, contacts, runbooks |
-| Reviewed in pull requests | Edited in the browser, history kept automatically |
-
-The wiki is a Git repo too. Clone it with `git clone https://github.com/amyabelsql/DayOfData_Portland_2026.wiki.git`.
+```mermaid
+flowchart LR
+    S00[00 Setup] --> S01[01 First workflow] --> S02[02 SSMS]
+    S02 --> S03[03 Docs and wiki] --> S04[04 Issues and board]
+    S04 --> S05[05 Containers] --> S06[06 Copilot and PRs]
+    S06 --> S07[07 Guardrails] --> S99[99 Cleanup]
+```
 
 ## Pages
-
-**Team**
-- [[On-Call Guide|On-Call-Guide]]: who is on call, what to check first, when to escalate
-- [[Naming Conventions|Naming-Conventions]]: files, branches, constraints, labels, commits
-
-**Standard operating procedures (SOPs)**
-- [[SOP: Schema Change|SOP-Schema-Change]]: from request to merged change
-- [[SOP: Change Window Checklist|SOP-Change-Window-Checklist]]: before, during, and after a production deploy
-
-**Runbooks (when something breaks)**
-- [[Runbook: Test Schema Check Failed|Runbook-Test-Schema-Failed]]
-- [[Runbook: Board Automation Failed|Runbook-Board-Automation-Failed]]
-
-## Links
-
-- [Repo README](https://github.com/amyabelsql/DayOfData_Portland_2026#readme): what this repo is and the demo run order
-- [Issues](https://github.com/amyabelsql/DayOfData_Portland_2026/issues) · [Pull requests](https://github.com/amyabelsql/DayOfData_Portland_2026/pulls) · [Actions](https://github.com/amyabelsql/DayOfData_Portland_2026/actions) · [Projects](https://github.com/amyabelsql/DayOfData_Portland_2026/projects)
+- [[How We Decide What To Automate|How-We-Decide-What-To-Automate]]
+- [[DemoShop Data Model|DemoShop-Data-Model]]
+- [[Pull Request Flow|Pull-Request-Flow]]
+- [[Branching]]
+- [[Deployment Runbook|Deployment-Runbook]]
