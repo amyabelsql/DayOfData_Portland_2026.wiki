@@ -13,7 +13,7 @@ File a request for any of these.
 - A data fix, like updating or deleting rows in production
 - A permission change, like giving an app account access to a schema
 
-You don't need a request to read data in a dev or test environment. If production is down or broken right now, skip the form and follow the [[Incident response SOP|Incident-Response-SOP]].
+You don't need a request to read data in a dev or test environment. If production is down or broken right now, skip the form and follow the [Incident response SOP](Incident-Response-SOP).
 
 ## Filling out the form
 

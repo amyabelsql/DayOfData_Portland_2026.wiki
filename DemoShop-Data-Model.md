@@ -1,6 +1,6 @@
 # DemoShop data model
 
-DemoShop has two tables. Every order belongs to one customer. The scripts that build them live in `database/schema/`, and the constraint names follow the [[Naming conventions|Naming-Conventions]].
+DemoShop has two tables. Every order belongs to one customer. The scripts that build them live in `database/schema/`, and the constraint names follow the [Naming conventions](Naming-Conventions).
 
 ```mermaid
 erDiagram

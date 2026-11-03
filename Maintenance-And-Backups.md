@@ -6,7 +6,7 @@ What runs on its own every night and week, and when we're allowed to make change
 
 Planned changes to production go out **Tuesday and Thursday between 8 PM and 10 PM Pacific**. High risk changes only go out in a window, and someone from the team has to be online for the whole thing.
 
-Emergency fixes during an incident can go out any time. See [[Incident response SOP|Incident-Response-SOP]].
+Emergency fixes during an incident can go out any time. See [Incident response SOP](Incident-Response-SOP).
 
 ## Nightly schedule
 

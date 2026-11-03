@@ -35,7 +35,7 @@ The `database-tests` check must be green before anything can merge. It builds a 
 - Procs, views, and functions use `CREATE OR ALTER`.
 - Every proc starts with `SET NOCOUNT ON`.
 - Creates are guarded with `IF OBJECT_ID(...) IS NULL` or `IF NOT EXISTS`, so the script is safe to run twice.
-- Names follow the [[Naming conventions|Naming-Conventions]].
+- Names follow the [Naming conventions](Naming-Conventions).
 - New indexes are worth it. Check for an existing index that already covers the query.
 - Big updates or deletes run in batches so they don't block users or blow up the log.
 - There's a test that would fail if the change were wrong.

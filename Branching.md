@@ -4,7 +4,7 @@
 
 ## How a change moves
 
-1. Create a branch from `main`. Name it using the [[Naming conventions|Naming-Conventions]], like `dba/add-orderdate-index`.
+1. Create a branch from `main`. Name it using the [Naming conventions](Naming-Conventions), like `dba/add-orderdate-index`.
 2. Commit your change, the test, and the rollback script.
 3. Push and open a pull request.
 4. If the tests fail, fix it on the same branch. Don't open a new pull request.

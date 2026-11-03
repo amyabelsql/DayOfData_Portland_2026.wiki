@@ -36,7 +36,7 @@ Every card has two extra fields that a DBA fills in at triage.
 | Medium | Could slow things down or affect one app | A new index on a busy table |
 | High | Could cause downtime or data loss | Changing a column type, a large data fix |
 
-High risk changes need two approvals and go out in a maintenance window. See [[Deployment runbook|Deployment-Runbook]].
+High risk changes need two approvals and go out in a maintenance window. See [Deployment runbook](Deployment-Runbook).
 
 ## Weekly triage
 

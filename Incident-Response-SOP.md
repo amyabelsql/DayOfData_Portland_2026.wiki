@@ -34,7 +34,7 @@ flowchart TD
 3. **Post an update** in the incident channel using the template below.
 4. **Check recent changes.** Look at what merged to `main` in the last day. If a change lines up with when things broke, roll it back first and investigate later. Every change has a rollback script in `database/rollback/`.
 5. **Look around.** If nothing was deployed, check the basics with the queries below.
-6. **Escalate** if you're not making progress. See [[On-call rotation|On-Call-Rotation]] for who to call.
+6. **Escalate** if you're not making progress. See [On-call rotation](On-Call-Rotation) for who to call.
 
 ## Handy first queries
 
@@ -76,4 +76,4 @@ Next update: 3:00 PM
 
 1. Open an issue with the `on-call` label that explains what happened and links to any pull requests.
 2. For any SEV 1 or SEV 2, write a short review within 5 business days. Cover what happened, how we found it, and what we'll change so it doesn't happen again. No blame. We're fixing the system, not the person.
-3. If you fixed something by hand, ask whether it should be a runbook or automated. See [[How we decide what to automate|How-We-Decide-What-To-Automate]].
+3. If you fixed something by hand, ask whether it should be a runbook or automated. See [How we decide what to automate](How-We-Decide-What-To-Automate).

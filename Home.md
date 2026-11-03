@@ -6,13 +6,13 @@ Welcome. This is where the DemoShop data team keeps how we work. If you need som
 
 | I need to... | Go here |
 |---|---|
-| Ask for a database change | [[Request a database change|Request-A-Database-Change]] |
+| Ask for a database change | [Request a database change](Request-A-Database-Change) |
 | See what the team is working on | [Database Work project board](https://github.com/users/amyabelsql/projects/11) |
-| Get a pull request reviewed | [[Reviewing pull requests|Reviewing-Pull-Requests]] |
-| Handle something that's broken right now | [[Incident response SOP|Incident-Response-SOP]] |
-| Find out who's on call | [[On-call rotation|On-Call-Rotation]] |
-| Name a new table, proc, or index | [[Naming conventions|Naming-Conventions]] |
-| Ship a change to production | [[Deployment runbook|Deployment-Runbook]] |
+| Get a pull request reviewed | [Reviewing pull requests](Reviewing-Pull-Requests) |
+| Handle something that's broken right now | [Incident response SOP](Incident-Response-SOP) |
+| Find out who's on call | [On-call rotation](On-Call-Rotation) |
+| Name a new table, proc, or index | [Naming conventions](Naming-Conventions) |
+| Ship a change to production | [Deployment runbook](Deployment-Runbook) |
 
 ## How work gets to us
 

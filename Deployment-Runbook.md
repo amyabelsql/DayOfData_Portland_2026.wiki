@@ -34,4 +34,4 @@ flowchart LR
 
 ## If it goes wrong
 
-Don't debug in production. Run the rollback script from `database/rollback/`, confirm things are back to normal, then reopen the issue and figure it out on a branch. If users are affected, switch to the [[Incident response SOP|Incident-Response-SOP]].
+Don't debug in production. Run the rollback script from `database/rollback/`, confirm things are back to normal, then reopen the issue and figure it out on a branch. If users are affected, switch to the [Incident response SOP](Incident-Response-SOP).

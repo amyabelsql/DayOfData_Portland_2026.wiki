@@ -35,7 +35,7 @@ gantt
 - Answer a page within 15 minutes, day or night.
 - Keep your laptop and a working VPN with you.
 - Watch the nightly checks. If one fails, it opens an issue with the `automation` and `needs-dba` labels. Look at it first thing.
-- Handle anything urgent with the [[Incident response SOP|Incident-Response-SOP]].
+- Handle anything urgent with the [Incident response SOP](Incident-Response-SOP).
 - Normal requests on the board can wait for business hours.
 
 ## Escalation
