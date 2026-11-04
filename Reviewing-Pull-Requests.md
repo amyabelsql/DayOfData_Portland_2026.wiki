@@ -74,4 +74,4 @@ sequenceDiagram
     PR->>PR: Merges when everything is green
 ```
 
-On this demo repo, required approvals are set to 0 so one person can run the whole talk. On a real team, set it to at least 1.
+On this demo repo, required approvals are set to 0 so one person can work through the demos alone. On a real team, set it to at least 1.

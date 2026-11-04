@@ -2,6 +2,8 @@
 
 Welcome. This is where the DemoShop data team keeps how we work. If you need something from a DBA, are about to go on call, or just want to know why we name things the way we do, start here.
 
+> This is a sample wiki. DemoShop and its team are made up, but the pages show what a real DBA team wiki can look like. Step 03 in the [repo](https://github.com/amyabelsql/DayOfData_Portland_2026/tree/main/03_DocsWikiMermaid) explains how it works, and you can copy any page for your own team.
+
 ## I need to...
 
 | I need to... | Go here |
